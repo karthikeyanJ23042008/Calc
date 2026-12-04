@@ -25,6 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
 index.html
 
 <!DOCTYPE html>
@@ -136,11 +137,12 @@ function calculate() {
         display.innerHTML = "Error";
     }
 }
-
+```
 
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/9f528595-25b4-46cb-9510-9a296a4d3f97" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e3c3fe06-738b-426d-9d84-244942a498a2" />
+
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
