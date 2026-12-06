@@ -1,5 +1,5 @@
 # Ex.06 Design of a Standard Calculator
-## Date:04/12/2026
+## Date:6/12/2026
 
 ## AIM:
 To design a web application for a standard calculator with minimum five operations using JavaScript.
@@ -32,7 +32,7 @@ index.html
 <html>
 <head>
     <title> MyCalculator</title>
-    <link rel="stylesheet" href="style.css"
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -72,76 +72,56 @@ index.html
 
 style.css
 
-body {
-    background-color: #dceeff;
-    text-align: center;
-    font-family: Arial;
-}
+body
 
-.calculator {
-    background-color: #243447;
-    width: 280px;
-    padding: 20px;
-    border-radius: 12px;
-    margin: 50px auto;
+.calculator
+{
+    background-color:pink;
 }
-
-#display {
-    background-color: white;
-    color: black;
-    padding: 15px;
-    margin-bottom: 15px;
+input
+{
+    width: 210px;
+    height: 40px;
+    font-size: 22px;
     text-align: right;
-    font-size: 25px;
-    border-radius: 5px;
+    border-radius: 8px;
+    background-color: white;
 }
-
-button {
-    width: 55px;
-    height: 45px;
-    margin: 4px;
-    border: none;
-    border-radius: 6px;
-    background-color: #e6e6e6;
-    font-size: 18px;
+button
+{
+    width: 45px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: rgb(128, 0, 122);
+    color: rgb(255, 255, 255);
+    font-size: 16px;
 }
-
-button:hover {
-    background-color: #a8d8ff;
+button:hover
+{
+    background-color: pink ;
 }
 
 script.js
 
-
-let display = document.getElementById("display");
-
 function press(value) {
-    if (display.innerHTML === "0" &&
-        !["+", "-", "*", "/", "."].includes(value)) {
-        display.innerHTML = value;
-    }
-    else {
-        display.innerHTML += value;
-    }
+    document.getElementById("display").innerHTML += value;
 }
 
-
 function clearDisplay() {
-    display.innerHTML = "0";
+    document.getElementById("display").innerHTML = "0";
 }
 
 function calculate() {
-    try {
-        display.innerHTML = eval(display.innerHTML);
-    } catch {
-        display.innerHTML = "Error";
-    }
+    let result = eval(document.getElementById("display").innerHTML);
+    document.getElementById("display").innerHTML = result;
 }
+
 ```
 
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e3c3fe06-738b-426d-9d84-244942a498a2" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b2150d02-30ea-404b-98e1-6f5f252b4699" />
+
 
 
 ## RESULT:
